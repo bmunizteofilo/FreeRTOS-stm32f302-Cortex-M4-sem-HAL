@@ -1,0 +1,7 @@
+../Src/main.c:31:13:clock_init_72MHz_from_HSE12	7
+../Src/main.c:83:6:gpios_init	1
+../Src/main.c:112:13:vTaskBlinkPB13	1
+../Src/main.c:124:13:vTaskBlinkPA5	1
+../Src/main.c:136:6:vApplicationMallocFailedHook	1
+../Src/main.c:137:6:vApplicationStackOverflowHook	1
+../Src/main.c:141:5:main	1

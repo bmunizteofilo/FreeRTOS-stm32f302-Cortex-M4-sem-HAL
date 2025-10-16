@@ -1,0 +1,7 @@
+../Src/main.c:31:13:clock_init_72MHz_from_HSE12	16	static,ignoring_inline_asm
+../Src/main.c:83:6:gpios_init	4	static
+../Src/main.c:112:13:vTaskBlinkPB13	24	static
+../Src/main.c:124:13:vTaskBlinkPA5	24	static
+../Src/main.c:136:6:vApplicationMallocFailedHook	16	static,ignoring_inline_asm
+../Src/main.c:137:6:vApplicationStackOverflowHook	24	static,ignoring_inline_asm
+../Src/main.c:141:5:main	16	static,ignoring_inline_asm
